@@ -1,7 +1,5 @@
 <img src="img/portada.png" width="100%" alt="Antonio Priego, desarrollador full stack">
 
-Desarrollador full stack. Trabajo con Laravel, Blade y Vue en un ERP, y por mi cuenta diseño y programo aplicaciones web.
-
 ## Proyectos
 
 <a href="https://tavern20.es"><img src="img/tavern20.png" width="410" alt="Tavern20: partidas de Dungeons & Dragons online, en tiempo real. Angular, Node.js y Socket.IO"></a>
